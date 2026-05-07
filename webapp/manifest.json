@@ -1,0 +1,61 @@
+{
+  "_version": "1.32.0",
+
+  "sap.app": {
+    "id": "com.demo",
+    "type": "application",
+    "title": "Product Manager",
+    "applicationVersion": {
+      "version": "1.0.0"
+    }
+  },
+
+  "sap.ui5": {
+    "rootView": {
+      "viewName": "com.demo.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "app"
+    },
+
+    "models": {
+      "": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/products.json"
+      }
+    },
+
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "com.demo.view",
+        "controlId": "app",
+        "controlAggregation": "pages",
+        "async": true
+      },
+
+      "routes": [
+        {
+          "pattern": "",
+          "name": "main",
+          "target": "main"
+        },
+        {
+          "pattern": "detail/{index}",
+          "name": "detail",
+          "target": "detail"
+        }
+      ],
+
+      "targets": {
+        "main": {
+          "viewName": "Main"
+        },
+        "detail": {
+          "viewName": "Detail"
+        }
+      }
+    }
+  }
+}

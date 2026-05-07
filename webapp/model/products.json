@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "name": "Laptop Pro 15",
+      "category": "Electronics",
+      "price": 85000,
+      "quantity": 10
+    },
+    {
+      "name": "Wireless Mouse",
+      "category": "Accessories",
+      "price": 1200,
+      "quantity": 50
+    },
+    {
+      "name": "Mechanical Keyboard",
+      "category": "Accessories",
+      "price": 4500,
+      "quantity": 25
+    },
+    {
+      "name": "Smartphone X",
+      "category": "Electronics",
+      "price": 65000,
+      "quantity": 15
+    },
+    {
+      "name": "27-inch Monitor",
+      "category": "Electronics",
+      "price": 18000,
+      "quantity": 8
+    },
+    {
+      "name": "USB-C Hub",
+      "category": "Accessories",
+      "price": 2500,
+      "quantity": 30
+    },
+    {
+      "name": "Office Chair",
+      "category": "Furniture",
+      "price": 12000,
+      "quantity": 5
+    },
+    {
+      "name": "Standing Desk",
+      "category": "Furniture",
+      "price": 22000,
+      "quantity": 3
+    }
+  ]
+}

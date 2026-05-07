@@ -1,0 +1,104 @@
+<mvc:View
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:core="sap.ui.core"
+  controllerName="com.demo.controller.Main">
+
+  <Page title="Products">
+
+    <!-- TOP RIGHT: ADD -->
+    <headerContent>
+      <Button
+        text="Add"
+        icon="sap-icon://add"
+        type="Emphasized"
+        press="onAddProduct" />
+    </headerContent>
+
+    <!-- SEARCH + FILTER -->
+   <subHeader>
+  <Toolbar>
+
+    <!-- SEARCH -->
+    <SearchField
+      width="100%"
+      placeholder="Search products"
+      liveChange="onSearch" />
+
+    <!-- CATEGORY FILTER -->
+    <Select
+      id="categoryFilter"
+      width="12rem"
+      change="onCategoryFilter">
+
+      <items>
+        <core:Item key="" text="All Categories" />
+        <core:Item key="Electronics" text="Electronics" />
+        <core:Item key="Accessories" text="Accessories" />
+        <core:Item key="Furniture" text="Furniture" />
+      </items>
+
+    </Select>
+
+  </Toolbar>
+</subHeader>
+
+    <!-- TABLE -->
+    <content>
+
+      <Table
+        id="productTable"
+        items="{/products}"
+        inset="false">
+
+        <!-- COLUMN HEADERS -->
+        <columns>
+          <Column>
+            <Text text="Product Name" />
+          </Column>
+
+          <Column>
+            <Text text="Category" />
+          </Column>
+
+          <Column hAlign="End">
+            <Text text="Price (₹)" />
+          </Column>
+
+          <Column hAlign="Center">
+            <Text text="Qty" />
+          </Column>
+
+          <Column hAlign="Center">
+            <Text text="Actions" />
+          </Column>
+        </columns>
+
+        <!-- ROW TEMPLATE -->
+        <items>
+          <ColumnListItem
+            type="Active"
+            press="onItemPress">
+
+            <cells>
+              <Text text="{name}" />
+              <Text text="{category}" />
+              <Text text="{price}" />
+              <Text text="{quantity}" />
+
+              <Button
+                icon="sap-icon://delete"
+                type="Reject"
+                press="onDeleteProduct" />
+            </cells>
+
+          </ColumnListItem>
+        </items>
+
+      </Table>
+
+    </content>
+
+  </Page>
+
+</mvc:View>
